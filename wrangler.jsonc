@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "personal-trainer-portfolio",
+  "name": "dandara-personal-trainer",
   "compatibility_date": "2026-12-03",
   "observability": {
     "enabled": true
