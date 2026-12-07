@@ -8,9 +8,9 @@ export default {
         surface: "#111114",
         elevated: "#16161B",
         accent: {
-          DEFAULT: "#F97316",
-          hover: "#EA580C",
-          light: "#FB923C",
+          DEFAULT: "#9333EA",
+          hover: "#7E22CE",
+          light: "#C084FC",
         },
       },
       fontFamily: {
@@ -19,8 +19,8 @@ export default {
         mono: ['"JetBrains Mono"', "monospace"],
       },
       boxShadow: {
-        "accent-glow": "0 8px 28px rgba(249, 115, 22, 0.28)",
-        "accent-glow-strong": "0 12px 36px rgba(249, 115, 22, 0.42)",
+        "accent-glow": "0 8px 28px rgba(147, 51, 234, 0.30)",
+        "accent-glow-strong": "0 12px 36px rgba(147, 51, 234, 0.45)",
       },
     },
   },

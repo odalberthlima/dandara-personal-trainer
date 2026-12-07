@@ -10,15 +10,25 @@ export function Footer({ onOpenModal }: FooterProps) {
     <footer className="border-t border-white/[0.08] bg-surface py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-          <div>
-            <a href="#topo" className="font-heading text-2xl font-bold tracking-wider text-white">
-              {siteConfig.brand.logoText}
-              <span className="text-accent">.</span>
-            </a>
-            <p className="mt-1.5 text-sm text-zinc-400">{siteConfig.brand.tagline}</p>
-            <p className="mt-1 font-mono text-xs text-zinc-500">
-              {siteConfig.brand.cref} • {siteConfig.brand.city}
-            </p>
+          <div className="flex items-center gap-3.5">
+            <img
+              src="/images/logo-dandara-emblem.webp"
+              alt="Logo Dandara Martins"
+              width={52}
+              height={52}
+              loading="lazy"
+              className="h-[52px] w-[52px] shrink-0 rounded-full border border-accent/40 object-cover shadow-accent-glow"
+            />
+            <div>
+              <a href="#topo" className="font-heading text-2xl font-bold tracking-wider text-white">
+                {siteConfig.brand.logoText}
+                <span className="text-accent">.</span>
+              </a>
+              <p className="mt-1.5 text-sm text-zinc-400">{siteConfig.brand.tagline}</p>
+              <p className="mt-1 font-mono text-xs text-zinc-500">
+                {siteConfig.brand.cref} • {siteConfig.brand.city}
+              </p>
+            </div>
           </div>
 
           <div className="flex flex-wrap items-center gap-3">

@@ -61,17 +61,17 @@ export interface FaqItem {
 
 export const siteConfig = {
   brand: {
-    firstName: "Henrique",
-    fullName: "Henrique Costa",
-    logoText: "HENRIQUE",
-    tagline: "Personal Trainer • Treinamento Científico & Biomecânica",
+    firstName: "Dandara",
+    fullName: "Dandara Martins",
+    logoText: "DANDARA",
+    tagline: "Personal Trainer • Emagreça sem perder massa muscular",
     cref: "CREF 045812-G/SP",
     city: "São Paulo & Consultoria Global",
-    email: "contato@henriquecostapersonal.com.br",
-    instagramUrl: "https://instagram.com",
+    email: "contato@dandaramartinspersonal.com.br",
+    instagramUrl: "https://www.instagram.com/dandaramartinspersonal/",
     whatsappNumber: "5511999999999",
     defaultWhatsAppGreeting:
-      "Olá Henrique! Vi seu portfólio e gostaria de saber mais sobre como iniciar os treinos.",
+      "Olá Dandara! Vi seu portfólio e gostaria de saber mais sobre como iniciar os treinos.",
     portfolioCredit: "Lumen — Soluções Digitais",
   },
 
@@ -93,7 +93,7 @@ export const siteConfig = {
     primaryCta: "Montar Meu Plano",
     secondaryCta: "Ver Planos",
     image: "/images/hero-trainer.webp",
-    imageAlt: "Henrique Costa Personal Trainer em estúdio de treinamento de força",
+    imageAlt: "Dandara Martins Personal Trainer",
   },
 
   marqueeItems: [
@@ -200,7 +200,7 @@ export const siteConfig = {
         profile: "Empresário, 34 anos",
         resultTag: "Consultoria Online",
         quote:
-          "Com os ajustes por vídeo do Henrique, eliminei a dor no ombro e voltei a progredir carga com confiança.",
+          "Com os ajustes por vídeo da Dandara, eliminei a dor no ombro e voltei a progredir carga com confiança.",
       },
       {
         id: "t2",
@@ -296,14 +296,14 @@ export const siteConfig = {
   },
 
   about: {
-    eyebrow: "Sobre o Profissional",
-    titlePrefix: "Prazer, sou o",
-    titleHighlight: "Henrique Costa",
+    eyebrow: "Sobre a Profissional",
+    titlePrefix: "Prazer, sou a",
+    titleHighlight: "Dandara Martins",
     badgeYears: "+10 ANOS",
     badgeLabel: "Prática clínica e esportiva",
-    image: "/images/about-trainer.webp",
-    imageAlt: "Retrato editorial de Henrique Costa, Personal Trainer",
-    bio: "Sou Bacharel em Educação Física, especialista em Biomecânica e Treinamento de Força. Há mais de 10 anos ajudo alunos a conquistarem definição, hipertrofia e autonomia sem dor, unindo avaliação postural e periodização direta para cada rotina.",
+    image: "/images/logo-dandara.webp",
+    imageAlt: "Logotipo Dandara Martins Personal Trainer",
+    bio: "Personal Trainer especialista em emagrecimento sem perda de massa muscular e treinos personalizados. Ajudo alunos a conquistarem definição, força e constância com acompanhamento próximo — presencial ou online.",
     qualifications: ["Educação Física", "Biomecânica & Postura", "CREF 045812-G/SP"],
   },
 
